@@ -25,7 +25,7 @@ Download downmem simulator source code:
 git clone https://github.com/benbii/downmem.git
 
 Checkout specific commit: 
-git checkout 58ae1116ff12e502995322d7ff47ecc2ce2ebdc8 // Fri Sep 26 15:50:20 2025, libdmm supports 2 IS in one compilation
+git checkout f5cac46d0363a6ed59b457b23a33dff0c6b384fe // Wed Oct 15 10:11:02 2025 +0800, Various compile and runtime bugfixes
 
 Download compiler source code: 
 git clone https://github.com/llvm/llvm-project.git // Due to network restrictions, domestic users may occasionally fail to download. You can use a domestic mirror instead: git clone https://mirrors.tuna.tsinghua.edu.cn/git/llvm-project.git
