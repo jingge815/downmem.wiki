@@ -1,4 +1,3 @@
-Welcome to the downmem wiki!
 [Todo]
 1.support for atim pim (ATiM: Autotuning Tensor Programs for Processing-in-DRAM , https://arxiv.org/pdf/2412.19630, https://github.com/SNU-CODElab/atim);
 2.support for cinm(A compilation infrastructure for heterogeneous compute in-memory and compute near-memory paradigms, https://arxiv.org/pdf/2301.07486, https://github.com/tud-ccc/Cinnamon)
